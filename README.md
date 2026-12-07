@@ -4,6 +4,6 @@
 
 Le PDF : [playbook-claude-seo-geo.pdf](playbook-claude-seo-geo.pdf) (24 pages).
 
-Le guide en ligne : https://chatseo.app/go/alexis53
+Pour brancher les données en direct (volumes, résultats Google, backlinks, Search Console, réponses des IA) : [ChatSEO, 7 jours d'essai gratuit](https://chatseo.app/go/alexis53).
 
 Les liens ChatSEO de ce playbook sont des liens d'affiliation.
